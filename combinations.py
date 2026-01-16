@@ -1,8 +1,7 @@
 def fact(n):
-    result = 1
-    for i in range(1, n + 1):
-        result *= i
-    return result
+    if n == 0 or n == 1:
+        return 1
+    return n * fact(n-1)
 
 def comb(n, k):
     if k > n or k < 0:
